@@ -254,7 +254,8 @@ async function main() {
 						size = size || 'small';
 						link = link.replace(/_/g, ' ').trim();
 						sprite = sprite.replace(/_/g, ' ').trim();
-						return `{{Sprite|${sprite}|${size}|1|1|link=${link}}}`;
+						const linkParam = (sprite === link) ? '' : `|link=${link}`;
+						return `{{Sprite|${sprite}|${size}|1|1${linkParam}}}`;
 					});
 
 					return enemyEntries;
