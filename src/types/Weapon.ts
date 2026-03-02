@@ -1,0 +1,31 @@
+export interface WeaponData {
+	[key: string]: [Weapon],
+}
+
+export interface Weapon {
+	level?: number,
+	name?: string,
+	contentGroup?: string,
+	bulletType?: string,
+	frameName?: string,
+	texture?: string,
+	collectionFrame?: string,
+	isEvolution?: boolean,
+  isUnlocked?: boolean,
+	sealable?: boolean,
+	isSpecialOnly?: boolean,
+	isPowerUp?: boolean,
+	unexcludeSelf?: boolean,
+  poolLimit?: number,
+  rarity?: number,
+  interval?: number,
+	duration?: number,
+	hitBoxDelay?: number,
+  repeatInterval?: number,
+  power?: number,
+  area?: number,
+  speed?: number,
+  amount?: number,
+  knockback?: number,
+  hitsWalls?: boolean,
+}

@@ -5,7 +5,8 @@
 	"main": "./src/enemy-waves.ts",
 	"scripts": {
 		"build": "tsc",
-		"start": "ts-node ./src/enemy-waves.ts",
+		"waves": "ts-node ./src/enemy-waves.ts",
+		"weights": "ts-node ./src/weight-pool.ts",
 		"update-init": "git submodule update --init --remote --recursive",
 		"update": "git submodule update --remote --recursive"
 	},
