@@ -1,3 +1,4 @@
 [submodule "VampireSurvivorsFiles"]
 	path = VampireSurvivorsFiles
-	url = https://github.com/Dezzelshipc/VampireSurvivorsFiles
+	url = https://github.com/SurvivatonsAndMore/VampireSurvivorsFiles.git
+	branch = beta-ongoing
